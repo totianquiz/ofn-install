@@ -59,7 +59,7 @@
           msg: '`{{ git_version }}` deployed to {{ inventory_hostname }}'
           channel: "#devops-notifications"
           username: "ansible executed by {{ lookup('env','USER') }}"
-        when: inventory_hostname not in groups['local']
+        when: inventory_hostname not in groups['local'] and (notify_slack | default(true))
 
       rescue:
         - name: Notify slack of deployment failure
@@ -68,7 +68,7 @@
             msg: 'Deployment FAILED for {{ inventory_hostname }}'
             channel: "#devops-notifications"
             username: "ansible executed by {{ lookup('env','USER') }}"
-          when: inventory_hostname not in groups['local']
+          when: inventory_hostname not in groups['local'] and (notify_slack | default(true))
 
         - debug:
             msg: Deployment failed

@@ -77,6 +77,15 @@ cr_prod
 cr_pruebas
 
 #------------------------------------------------------------------------------
+# Mexico (Pylon México)
+
+[mx_prod]
+totianquiz.mx ansible_host=143.198.131.85
+
+[mx:children]
+mx_prod
+
+#------------------------------------------------------------------------------
 # Hungary
 [hu_prod]
 openfood.hu ansible_host=164.92.184.120
@@ -241,6 +250,7 @@ gr_staging
 
 [ofn_servers:children]
 local
+mx
 au
 ca
 ie

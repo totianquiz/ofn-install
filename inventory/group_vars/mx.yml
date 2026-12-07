@@ -1,0 +1,25 @@
+---
+
+# México (Pylon México). Basado en cr.yml (Costa Rica).
+# See https://github.com/openfoodfoundation/ofn-install/wiki/Setup for more info
+checkout_zone: Mexico          # Crear en el admin una zona "Mexico" (tipo país) para limitar el checkout a México
+country_code: MX
+currency: MXN
+locale: es                     # OFN no trae es_MX; se usa es
+available_locales: es,en
+language: es_MX.UTF-8          # Idioma del sistema del servidor
+language_packages:
+  - language-pack-es-base
+l10n_repo: https://github.com/totianquiz/totianquiz.mx.git  # states.yml (fuente: PYLO/l10n_mx)
+timezone: America/Mexico_City
+
+# developer_email (aviso de Let's Encrypt y actualizaciones de seguridad) está en
+# host_vars/<dominio>/secrets.yml para no publicarlo.
+
+# Llaves de /files/keys con acceso SSH al servidor.
+# No se incluye core_devs (equipo global de OFN) salvo que Pylon lo pida.
+users_sysadmin:
+  - keting
+
+# No avisar al Slack del equipo global de OFN (#devops-notifications) en provision/deploy.
+notify_slack: false

@@ -1,0 +1,20 @@
+---
+
+domain: totianquiz.mx
+host_id: mx-prod
+rails_env: production
+
+mail_domain: totianquiz.mx
+
+certbot_domains:
+  - totianquiz.mx
+  - www.totianquiz.mx
+
+# Droplet de 4 GB sin swap: el build de assets necesita margen.
+swapfile_size: 2G
+
+# Versión a instalar: "<cuenta de GitHub>:<tag>" del fork totianquiz/openfoodnetwork
+# (OFN + personalización de Totianquiz, ver config/totianquiz/README.md en ese repo).
+github_key: totianquiz:v7.0.3-tq1
+
+# admin_email y developer_email están en secrets.yml (no se publican).
