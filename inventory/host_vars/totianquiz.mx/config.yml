@@ -15,6 +15,6 @@ swapfile_size: 2G
 
 # Versión a instalar: "<cuenta de GitHub>:<tag>" del fork totianquiz/openfoodnetwork
 # (OFN + personalización de Totianquiz, ver config/totianquiz/README.md en ese repo).
-github_key: totianquiz:v7.0.3-tq1
+github_key: totianquiz:v7.0.3-tq2
 
 # admin_email y developer_email están en secrets.yml (no se publican).
